@@ -334,6 +334,21 @@
 .exhibit-wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
 .exhibit-wrap .instagram-media{margin:0 auto !important}
 @media (max-width:820px){.exhibit-wrap{grid-template-columns:1fr}.carousel-arrow.prev{left:0}.carousel-arrow.next{right:0}.carousel-slide img{max-height:420px}}
+
+  .hl-yellow{background:var(--gold-bright); color:#191204; padding:0 5px; border-radius:4px; font-weight:700}
+  .values{list-style:none; padding:0; margin:18px 0 0}
+  .values li{border-left:4px solid var(--gold-bright); background:var(--surface); border-radius:0 10px 10px 0; padding:12px 16px; margin-bottom:10px; box-shadow:var(--shadow-sm)}
+  .connect-list{list-style:none; padding:0; margin:18px 0 0; display:grid; gap:12px}
+  @media(min-width:700px){ .connect-list{grid-template-columns:1fr 1fr} }
+  .connect-list li{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg); padding:16px 18px; box-shadow:var(--shadow-sm)}
+  .connect-list li strong{display:block; font-size:.82rem; letter-spacing:.08em; text-transform:uppercase; color:var(--gold); margin-bottom:4px}
+  .connect-list li a{font-weight:700; color:var(--ink); word-break:break-all}
+  .act-card{overflow:hidden; padding:0}
+  .act-card img{width:100%; height:300px; object-fit:cover; display:block}
+  .act-card .act-body{padding:18px 20px 22px}
+  .act-card h3{margin-bottom:6px}
+  .act-card p{color:var(--muted)}
+  .act-tag{display:inline-block; font-size:.75rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:#191204; background:var(--gold-bright); border-radius:999px; padding:3px 10px; margin-bottom:10px}
 </style>
 </head>
 <body>
@@ -353,12 +368,15 @@
         <span class="tag">SR&amp;ED · R&amp;D · Grants</span>
       </a>
       <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Kevin</a>
+        <a href="activities.html">Activities</a>
         <a href="#sred">SR&amp;ED</a>
         <a href="#assessment">R&amp;D Assessment</a>
         <a href="#services">Services</a>
         <a href="#programs">Programs</a>
         <a href="#cases">Success cases</a>
-        <a href="#about-kevin">About Kevin</a>
+        <a href="about.html">About Kevin</a>
         <a href="#process">How It Works</a>
         <a href="#pricing">Fees</a>
         <a href="#faq">FAQ</a>
@@ -372,12 +390,15 @@
       </div>
     </div>
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Kevin</a>
+      <a href="activities.html">Activities</a>
       <a href="#sred">SR&amp;ED &amp; R&amp;D</a>
       <a href="#assessment">R&amp;D Assessment Form</a>
       <a href="#services">Services</a>
       <a href="#programs">Programs</a>
       <a href="#cases">Success cases</a>
-      <a href="#about-kevin">About Kevin</a>
+      <a href="about.html">About Kevin</a>
       <a href="#process">How It Works</a>
       <a href="#pricing">Fees</a>
       <a href="#faq">FAQ</a>
@@ -402,7 +423,7 @@
       <div class="hero-grid">
         <div>
           <h1>SR&amp;ED &amp; R&amp;D funding is <em>what we do most.</em></h1>
-          <p class="lede">Our core work is the Scientific Research and Experimental Development (SR&amp;ED) tax credit — Canada's largest R&amp;D incentive — together with NRC IRAP and other innovation funding. If your team builds, tests, prototypes or solves hard technical problems, a significant share of that cost may already be claimable. KA.78896 finds it, documents it, and files it properly — and handles your other grants along the way.</p>
+          <p class="lede">Our core work is the Scientific Research and Experimental Development (SR&amp;ED) tax credit — <span class="hl-yellow">Canada's largest R&amp;D incentive</span> — together with NRC IRAP and other innovation funding. If your team builds, tests, prototypes or solves hard technical problems, a significant share of that cost may already be claimable. KA.78896 finds it, documents it, and files it properly — and handles your other grants along the way.</p>
           <div class="hero-ctas">
             <a class="btn btn-navy" href="#sred">See how SR&amp;ED works</a>
             <a class="btn btn-outline" href="#checker">Check what you qualify for</a>
@@ -1196,7 +1217,9 @@
           <li><a href="#services">Services</a></li>
           <li><a href="#programs">Programs we help with</a></li>
           <li><a href="#cases">Success cases</a></li>
-          <li><a href="#about-kevin">About Kevin</a></li>
+          <li><a href="about.html">About Kevin</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="about.html#connect">Find me / Connect</a></li>
           <li><a href="#process">How it works</a></li>
           <li><a href="#pricing">Fees</a></li>
           <li><a href="#faq">FAQ</a></li>
